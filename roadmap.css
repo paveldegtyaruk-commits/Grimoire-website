@@ -136,15 +136,15 @@
   gap: 8px;
   align-items: center;
 }
-.status.priority {
+.status.in-progress {
   color: var(--gold);
 }
-.status.priority>span {
-  width: 4px;
-  height: 4px;
-  background: var(--gold);
-  border-radius: 50%;
-  box-shadow: 0 0 8px #d0b17c55;
+.status.done {
+  color: #acd0a0;
+}
+.status.done > span {
+  font-size: 1rem;
+  line-height: 1;
 }
 .focus-copy h2 {
   font-size: 51px;
