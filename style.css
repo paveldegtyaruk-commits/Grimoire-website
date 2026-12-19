@@ -57,6 +57,16 @@
   }
 }
 
+a.store {
+  border-color: #d0b17c7a;
+}
+
+a.store:hover,
+a.store:focus-visible {
+  border-color: var(--gold);
+  background: #1b1710;
+}
+
 /* The guides link stays available when the full navigation is condensed. */
 @media (max-width: 880px) {
   .header .navlinks {
