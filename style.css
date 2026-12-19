@@ -4,6 +4,37 @@
 
 .arrow-icon{width:12px;height:12px;flex-shrink:0}
 
+.edition-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px clamp(24px, 5vw, 66px);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  margin-top: 24px;
+  padding: clamp(20px, 4vw, 42px);
+}
+
+.edition-feature-copy {
+  flex: 1 1 380px;
+}
+
+.edition-feature h2 {
+  font: 500 clamp(32px, 4vw, 46px)/1.08 Grimoire, Georgia, serif;
+  margin: 0 0 12px;
+}
+
+.edition-feature p {
+  color: var(--muted);
+  margin: 0;
+  max-width: 66ch;
+}
+
+.edition-feature .button {
+  gap: 10px;
+}
+
 
 /* About page navigation and project channels */
 .more-link{font-size:12px;margin:22px 0 0;color:var(--gold)}.more-link a{border-bottom:1px solid #d0b17c55;padding-bottom:4px}.more-link span{margin-left:8px}
